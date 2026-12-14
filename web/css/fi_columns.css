@@ -1,0 +1,70 @@
+/* =========================================================
+   FORCE INDIA - COLUMNS PAGE
+   ========================================================= */
+.fi-cols-page-header {
+  border-bottom: 0.0625rem solid #E5E7EB;
+  padding-bottom: 0.55rem;
+  margin-bottom: 1.25rem;
+}
+
+.fi-cols-page-title {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #9E1C1C;
+  text-transform: uppercase;
+  margin: 0;
+}
+
+.fi-cols-page-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.fi-cols-page-card {
+  background: #FFFFFF;
+  border: 0.0625rem solid #EAECEF;
+  border-radius: 0.35rem;
+  padding: 0.65rem 0.65rem 0.9rem 0.65rem;
+  text-align: center;
+  text-decoration: none;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 0.15rem 0.45rem rgba(0, 0, 0, 0.04);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.fi-cols-page-card:hover {
+  transform: translateY(-0.22rem);
+  box-shadow: 0 0.5rem 1.1rem rgba(0, 0, 0, 0.08);
+}
+
+.fi-cols-page-avatar {
+  width: 100%;
+  aspect-ratio: 1 / 1.02;
+  object-fit: cover;
+  border-radius: 0.28rem;
+  display: block;
+  margin-bottom: 0.65rem;
+}
+
+.fi-cols-page-name {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 0.84rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0;
+}
+
+@media (max-width: 768px) {
+  .fi-cols-page-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 480px) {
+  .fi-cols-page-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

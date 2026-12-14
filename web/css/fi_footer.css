@@ -1,0 +1,167 @@
+/* =========================================================
+   LIGHT EDITORIAL FOOTER (HOME PAGE FONT & SIZE MATCH)
+   ========================================================= */
+.fi-footer {
+  background: #FCF9F2;
+  color: #1F2937;
+  font-family: Georgia, serif;
+  padding: 2.75rem 0 0 0;
+  border-top: 0.0625rem solid #EAE5D9;
+}
+
+.fi-footer-inner {
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0 2rem;
+  box-sizing: border-box;
+}
+
+.fi-footer-grid {
+  display: grid;
+  grid-template-columns: 1.95fr 0.85fr 0.9fr;
+  column-gap: 3rem;
+  row-gap: 1.25rem;
+  padding-bottom: 0.45rem;
+  align-items: start;
+}
+
+.fi-footer-heading {
+  /* font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif; */
+  /* font-size: 1.02rem; */
+  font-family: Georgia, serif;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #000000;
+  text-transform: uppercase;
+  letter-spacing: 0.01em;
+  margin: 0 0 1rem 0;
+}
+
+.fi-footer-about {
+  /* font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif; */
+  /* font-size: 0.82rem; */
+  font-family: Georgia, serif;
+  font-size: 0.94rem;
+  font-weight: 400;
+  line-height: 1.68;
+  color: #1F2937;
+  margin: 0;
+  max-width: 35rem;
+}
+
+.fi-footer-links {
+  list-style-type: circle;
+  padding-left: 1.15rem;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.52rem;
+}
+
+.fi-footer-links li::marker {
+  color: #111827;
+}
+
+.fi-footer-links a {
+  /* font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif; */
+  /* font-size: 0.84rem; */
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #111827;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.fi-footer-links a:hover {
+  color: #A61C1C;
+}
+
+/* Social Icons Positioned Directly Below Right Link Columns */
+.fi-footer-socials {
+  grid-column: 2 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.95rem;
+  padding-left: 0.85rem;
+  padding-top: 0.4rem;
+  padding-bottom: 0.55rem;
+}
+
+.fi-footer-social-circle {
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 0.28rem;
+  background: #000000;
+  color: #FFFFFF;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 0.82rem;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.fi-footer-social-circle:hover {
+  background: #A61C1C;
+  transform: translateY(-0.05rem);
+}
+
+/* Scroll to Top Button Bar Just Above Red Copyright Strip */
+.fi-footer-topbtn-row {
+  width: 100%;
+  display: flex;
+  justify-content: flex-end;
+  padding: 0 0.65rem 0.35rem 0.65rem;
+  box-sizing: border-box;
+}
+
+.fi-scroll-top {
+  display: inline-block;
+  background: #A61C1C;
+  color: #FFFFFF;
+  font-family: Georgia, serif;
+  /* font-size: 0.75rem; */
+  font-size: 0.82rem;
+  font-weight: 500;
+  padding: 0.4rem 0.78rem;
+  border-radius: 0.25rem;
+  text-decoration: none;
+  transition: background 0.18s ease;
+}
+
+.fi-scroll-top:hover {
+  background: #881515;
+  color: #FFFFFF;
+}
+
+/* Bottom Full-Width Red Copyright Bar */
+.fi-footer-bottom {
+  background: #B92626;
+  border-top: none;
+  padding: 0.78rem 1rem;
+  /* font-family: 'Plus Jakarta Sans', 'Open Sans', sans-serif; */
+  /* font-size: 0.78rem; */
+  font-family: Georgia, serif;
+  font-size: 0.88rem;
+  font-weight: 400;
+  color: #FFFFFF;
+  text-align: center;
+}
+
+@media (max-width: 768px) {
+  .fi-footer-inner {
+    padding: 0 1.25rem;
+  }
+  .fi-footer-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.5rem;
+  }
+  .fi-footer-socials {
+    grid-column: 1 / -1;
+    padding-left: 0;
+    justify-content: flex-start;
+  }
+}

@@ -1,0 +1,16 @@
+User-agent: *
+Allow: /
+
+# Block private, auth, utility & API routes
+Disallow: /user-login
+Disallow: /user-registration
+Disallow: /forgot-password
+Disallow: /profile
+Disallow: /search
+Disallow: /banner
+Disallow: /admin/
+Disallow: /accounts/
+Disallow: /website-apis/
+Disallow: /api-proxy/
+# Sitemap
+Sitemap: https://forceindia.net/sitemap.xml

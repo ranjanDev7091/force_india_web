@@ -1,0 +1,181 @@
+/* =========================================================
+   FORCE INDIA - ARCHIVE EDITIONS PAGE (/archive/:year)
+   ========================================================= */
+.fi-main-layout {
+  align-items: stretch !important;
+}
+
+.fi-content-col {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fi-arc-scroll-area {
+  flex: 1 1 0;
+  height: 0;
+  min-height: 100%;
+  overflow-y: auto;
+  direction: rtl;
+  padding-left: 0.55rem;
+  padding-right: 0;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 transparent;
+}
+
+.fi-arc-scroll-area > * {
+  direction: ltr;
+}
+
+.fi-arc-scroll-area::-webkit-scrollbar {
+  width: 0.35rem;
+}
+
+.fi-arc-scroll-area::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+.fi-arc-title {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.55rem; */
+  /* font-weight: 800; */
+  /* color: #9E1C1C; */
+  font-family: Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #972323;
+  text-transform: uppercase;
+  margin: 0 0 1.25rem 0;
+  line-height: 1.25;
+  flex-shrink: 0;
+}
+
+/* Year Selector Pills Row */
+.fi-arc-years-row {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 1.5rem;
+  flex-shrink: 0;
+}
+
+.fi-arc-year-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.44rem 0.95rem;
+  border-radius: 0.3rem;
+  background: #C98282;
+  color: #FFFFFF;
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.78rem; */
+  font-family: Georgia, serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.18s ease, transform 0.15s ease;
+}
+
+.fi-arc-year-btn:hover {
+  /* background: #B04444; */
+  background: #B92626;
+}
+
+.fi-arc-year-btn.active {
+  /* background: #9E1C1C; */
+  background: #972323;
+  box-shadow: 0 0.15rem 0.45rem rgba(151, 35, 35, 0.25);
+}
+
+/* 3-Column Magazine Cover Grid */
+.fi-arc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.35rem;
+  padding-bottom: 0.5rem;
+  flex-shrink: 0;
+}
+
+.fi-arc-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  /* border: 0.0625rem solid #EAECEF; */
+  /* border-radius: 0.5rem; */
+  border: 0.0625rem solid #F0F0F0;
+  border-radius: 0.75rem;
+  box-shadow: 0 0.15rem 0.6rem rgba(0, 0, 0, 0.055);
+  padding: 0.7rem 0.7rem 0.9rem 0.7rem;
+  text-decoration: none;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.fi-arc-card:hover {
+  transform: translateY(-0.15rem);
+  /* border-color: #D1D5DB; */
+  /* box-shadow: 0 0.35rem 0.95rem rgba(0, 0, 0, 0.08); */
+  border-color: #E5CACA;
+  box-shadow: 0 0.35rem 0.95rem rgba(151, 35, 35, 0.09);
+}
+
+.fi-arc-cover-wrap {
+  width: 100%;
+  overflow: hidden;
+  border-radius: 0.45rem;
+  background: #F3F4F6;
+}
+
+.fi-arc-cover-img {
+  width: 100%;
+  aspect-ratio: 3 / 4.15;
+  object-fit: cover;
+  display: block;
+}
+
+.fi-arc-month-label {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.88rem; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #972323;
+  margin: 0.72rem 0 0 0.15rem;
+  line-height: 1.35;
+  transition: color 0.18s ease;
+}
+
+.fi-arc-card:hover .fi-arc-month-label {
+  /* color: #9E1C1C; */
+  color: #C42B2B;
+}
+
+@media (max-width: 960px) {
+  .fi-arc-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .fi-arc-scroll-area {
+    flex: none;
+    height: auto;
+    min-height: auto;
+    overflow-y: visible;
+    direction: ltr;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 520px) {
+  .fi-arc-grid {
+    grid-template-columns: 1fr;
+  }
+}

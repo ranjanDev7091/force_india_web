@@ -1,0 +1,65 @@
+/* =========================================================
+   Single Standard 100% Root Scale Across Entire Project
+   ========================================================= */
+:root {
+  --brand-purple: #6445E6;
+  --brand-purple-dark: #5637D6;
+  --brand-purple-shadow: #4328AC;
+  --brand-gold: #FFD84D;
+  --brand-mint: #3EE8B0;
+  --brand-mint-light: #52F7C1;
+  --bg-canvas: #F4F6F9;
+  --text-dark: #1E293B;
+  --text-muted: #94A3B8;
+
+  /* ForceIndia Brand Tokens (From Logo) */
+  --fi-red: #C8322B;
+  --fi-red-dark: #9E221D;
+  --fi-red-soft: #FBE9E8;
+  --fi-charcoal: #1A1A1A;
+  --fi-slate: #2B3036;
+  --fi-crosshair: #5A626A;
+  --fi-bg-light: #F8F9FA;
+  --fi-bg-cream: #F6F3EC;
+  --fi-text-dark: #14171A;
+  --fi-text-muted: #5C646C;
+  --fi-border: #E2E6EA;
+
+  --radius-sm: 0.875rem;
+  --radius-md: 1.25rem;
+  --radius-lg: 1.625rem;
+  --radius-xl: 2.25rem;
+  --radius-pill: 62.4375rem;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  /* Fixed 16px Root Scale (Consistent across 100% / 125% / 150% Windows scale) */
+  /* font-size: clamp(14px, 1.15vw, 16px); */
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  min-height: 100vh;
+  overflow-x: clip;
+  background: #FFFFFF;
+  font-family: 'PlusJakartaSansRegular', 'Nunito', sans-serif;
+  color: var(--fi-text-dark);
+}
+
+@media (max-width: 900px) {
+  html {
+    font-size: 15px;
+  }
+}

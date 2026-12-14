@@ -1,0 +1,274 @@
+/* =========================================================
+   FORCE INDIA - ADVERTISE WITH US PAGE (/advertise)
+   ========================================================= */
+.fi-adv-wrap {
+  display: flex;
+  flex-direction: column;
+  padding-top: 0.65rem;
+  padding-bottom: 1.75rem;
+}
+
+.fi-adv-header {
+  text-align: center;
+  /* margin-bottom: 2.15rem; */
+  margin-bottom: 2.35rem;
+}
+
+.fi-adv-title {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.75rem; */
+  /* font-weight: 800; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #222222;
+  /* margin: 0 0 0.55rem 0; */
+  margin: 0 0 0.7rem 0;
+  line-height: 1.25;
+}
+
+.fi-adv-subtitle {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.02rem; */
+  /* color: #1F2937; */
+  font-family: Georgia, serif;
+  font-size: 1.32rem;
+  font-weight: 700;
+  color: #222222;
+  margin: 0;
+  line-height: 1.35;
+}
+
+/* 4 Reasons Rows (Rounded Magazine Cover Left + Brand Red Heading & Text Right) */
+.fi-adv-reasons-list {
+  display: flex;
+  flex-direction: column;
+  /* gap: 2.35rem; */
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+
+.fi-adv-reason-row {
+  display: flex;
+  align-items: flex-start;
+  /* gap: 1.5rem; */
+  gap: 1.65rem;
+  padding-bottom: 2rem;
+  border-bottom: 0.0625rem solid #EDEDED;
+}
+
+.fi-adv-reason-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.fi-adv-cover-wrap {
+  flex-shrink: 0;
+  /* width: 7.35rem; */
+  /* border-radius: 0.45rem; */
+  width: 8.4rem;
+  border-radius: 0.65rem;
+  overflow: hidden;
+  border: 0.0625rem solid #E5E7EB;
+  box-shadow: 0 0.2rem 0.65rem rgba(0, 0, 0, 0.12);
+  background: #F3F4F6;
+}
+
+.fi-adv-cover-img {
+  width: 100%;
+  aspect-ratio: 3 / 4.15;
+  object-fit: cover;
+  display: block;
+}
+
+.fi-adv-reason-body {
+  flex: 1;
+  min-width: 0;
+  padding-top: 0.15rem;
+}
+
+.fi-adv-reason-heading {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.32rem; */
+  /* font-weight: 800; */
+  /* color: #9E1C1C; */
+  font-family: Georgia, serif;
+  font-size: 1.72rem;
+  font-weight: 700;
+  color: #972323;
+  text-transform: uppercase;
+  /* margin: 0 0 0.55rem 0; */
+  margin: 0 0 0.65rem 0;
+  line-height: 1.22;
+  letter-spacing: 0.01em;
+}
+
+.fi-adv-reason-text {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.81rem; */
+  /* color: #374151; */
+  font-family: Georgia, serif;
+  font-size: 0.96rem;
+  font-weight: 400;
+  color: #2F2F2F;
+  line-height: 1.72;
+  margin: 0;
+}
+
+/* Light Grey Bottom Section (C3R Tagline + Who reads FORCE) */
+.fi-adv-bottom-box {
+  background: #F4F5F6;
+  border-top: 0.0625rem solid #EAECEF;
+  border-radius: 0.35rem;
+}
+
+.fi-adv-tagline-box {
+  text-align: center;
+  padding: 1.35rem 1.85rem;
+  border-bottom: 0.0625rem solid #E5E7EB;
+}
+
+.fi-adv-tagline {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.86rem; */
+  /* color: #9E1C1C; */
+  font-family: Georgia, serif;
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: #972323;
+  line-height: 1.55;
+  margin: 0;
+}
+
+.fi-adv-readers-section {
+  text-align: center;
+  padding: 1.85rem 2rem 2.35rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fi-adv-readers-title {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.35rem; */
+  /* font-weight: 800; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 1.55rem;
+  font-weight: 700;
+  color: #222222;
+  margin: 0 0 1.05rem 0;
+}
+
+.fi-adv-readers-para {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.79rem; */
+  /* color: #374151; */
+  font-family: Georgia, serif;
+  font-size: 0.95rem;
+  color: #2F2F2F;
+  line-height: 1.72;
+  margin: 0 0 0.95rem 0;
+  /* max-width: 46rem; */
+  width: 100%;
+  max-width: none;
+  text-align: justify;
+}
+
+.fi-adv-bold-line {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.81rem; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 0.96rem;
+  font-weight: 700;
+  color: #222222;
+  line-height: 1.6;
+  margin: 0.35rem 0 0.75rem 0;
+  max-width: 45rem;
+}
+
+.fi-adv-dist-heading {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.84rem; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: #222222;
+  margin: 0.15rem 0 0.45rem 0;
+}
+
+.fi-adv-dist-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.65rem 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.fi-adv-dist-item {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.79rem; */
+  /* color: #374151; */
+  font-family: Georgia, serif;
+  font-size: 0.94rem;
+  color: #2F2F2F;
+  line-height: 1.58;
+}
+
+.fi-adv-contact-note {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.75rem; */
+  font-family: Georgia, serif;
+  font-size: 0.88rem;
+  color: #4B5563;
+  line-height: 1.68;
+  margin: 0;
+  max-width: 40rem;
+}
+
+.fi-adv-contact-link {
+  color: #2F2F2F;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.18s ease;
+}
+
+.fi-adv-contact-link:hover {
+  /* color: #9E1C1C; */
+  color: #972323;
+  text-decoration: underline;
+}
+
+@media (max-width: 560px) {
+  .fi-adv-title {
+    font-size: 1.6rem;
+  }
+
+  .fi-adv-subtitle {
+    font-size: 1.1rem;
+  }
+
+  .fi-adv-reason-heading {
+    font-size: 1.42rem;
+  }
+
+  .fi-adv-reason-row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .fi-adv-cover-wrap {
+    width: 8.5rem;
+  }
+
+  .fi-adv-tagline-box,
+  .fi-adv-readers-section {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

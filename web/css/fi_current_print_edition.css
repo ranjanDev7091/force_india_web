@@ -1,0 +1,241 @@
+/* =========================================================
+   FORCE INDIA - CURRENT PRINT EDITION (/in-this-issue)
+   ========================================================= */
+.fi-main-layout {
+  align-items: stretch !important;
+}
+
+.fi-content-col {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
+.fi-cpe-scroll-area {
+  flex: 1 1 0;
+  height: 0;
+  min-height: 100%;
+  overflow-y: auto;
+  direction: rtl;
+  padding-left: 0.55rem;
+  padding-right: 0;
+  display: flex;
+  flex-direction: column;
+  scrollbar-width: thin;
+  scrollbar-color: #CBD5E1 transparent;
+}
+
+.fi-cpe-scroll-area > * {
+  direction: ltr;
+}
+
+.fi-cpe-scroll-area::-webkit-scrollbar {
+  width: 0.35rem;
+}
+
+.fi-cpe-scroll-area::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+
+.fi-cpe-header {
+  /* border-bottom: 0.0625rem solid #E5E7EB; */
+  /* padding-bottom: 0.55rem; */
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1.15rem;
+  flex-shrink: 0;
+}
+
+.fi-cpe-title {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.45rem; */
+  /* font-weight: 800; */
+  /* color: #9E1C1C; */
+  font-family: Georgia, serif;
+  font-size: 1.85rem;
+  font-weight: 700;
+  color: #972323;
+  margin: 0;
+  line-height: 1.25;
+}
+
+.fi-cpe-section {
+  display: flex;
+  flex-direction: column;
+  /* margin-top: 1.5rem; */
+  margin-top: 1.75rem;
+  flex-shrink: 0;
+}
+
+.fi-cpe-sec-head {
+  /* border-bottom: 0.0625rem solid #E5E7EB; */
+  /* padding-bottom: 0.45rem; */
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 1.05rem;
+}
+
+.fi-cpe-sec-title {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 1.2rem; */
+  /* font-weight: 800; */
+  /* color: #9E1C1C; */
+  font-family: Georgia, serif;
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #972323;
+  margin: 0;
+  line-height: 1.25;
+}
+
+/* Single Unified White Card Container per Section */
+.fi-cpe-group-card {
+  display: flex;
+  flex-direction: column;
+  background: #FFFFFF;
+  /* border: 0.0625rem solid #EAECEF; */
+  /* border-radius: 0.5rem; */
+  /* box-shadow: 0 0.15rem 0.55rem rgba(0, 0, 0, 0.045); */
+  /* padding: 0.25rem 1.15rem; */
+  border: 0.0625rem solid #F0F0F0;
+  border-radius: 0.9rem;
+  box-shadow: 0 0.15rem 0.65rem rgba(0, 0, 0, 0.055);
+  padding: 0.45rem 1.4rem;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.fi-cpe-group-card:hover {
+  border-color: #E5CACA;
+  box-shadow: 0 0.35rem 0.95rem rgba(151, 35, 35, 0.085);
+}
+
+.fi-cpe-row {
+  display: flex;
+  /* align-items: flex-start; */
+  align-items: center;
+  /* gap: 1.15rem; */
+  /* padding: 0.9rem 0; */
+  gap: 1.35rem;
+  padding: 1.1rem 0;
+}
+
+.fi-cpe-thumb-link {
+  display: block;
+  flex-shrink: 0;
+  overflow: hidden;
+  border-radius: 0.55rem;
+}
+
+.fi-cpe-thumb {
+  /* width: 6.25rem; */
+  /* height: 6.25rem; */
+  /* border-radius: 0.35rem; */
+  width: 5.65rem;
+  height: 5.65rem;
+  object-fit: cover;
+  border-radius: 0.55rem;
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.fi-cpe-row:hover .fi-cpe-thumb {
+  transform: scale(1.04);
+}
+
+.fi-cpe-thumb.book-cover {
+  width: 4.75rem;
+  height: 6.5rem;
+  border-radius: 0.3rem;
+}
+
+.fi-cpe-body {
+  flex: 1;
+  min-width: 0;
+  /* padding-top: 0.15rem; */
+  padding-top: 0;
+}
+
+.fi-cpe-title-line {
+  /* margin: 0 0 0.32rem 0; */
+  /* line-height: 1.4; */
+  margin: 0 0 0.48rem 0;
+  line-height: 1.32;
+}
+
+.fi-cpe-link {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.98rem; */
+  /* color: #111827; */
+  font-family: Georgia, serif;
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #972323;
+  text-decoration: none;
+  transition: color 0.18s ease;
+}
+
+.fi-cpe-row:hover .fi-cpe-link,
+.fi-cpe-link:hover {
+  /* color: #9E1C1C; */
+  color: #C42B2B;
+}
+
+.fi-cpe-date-tag {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.74rem; */
+  /* color: #6B7280; */
+  font-family: Georgia, serif;
+  font-size: 0.78rem;
+  font-weight: 400;
+  color: #3D3D3D;
+  margin-left: 0.3rem;
+}
+
+.fi-cpe-excerpt {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.79rem; */
+  /* color: #374151; */
+  font-family: Georgia, serif;
+  font-size: 0.92rem;
+  color: #3D3D3D;
+  /* line-height: 1.5; */
+  line-height: 1.48;
+  /* margin: 0 0 0.38rem 0; */
+  margin: 0 0 0.45rem 0;
+}
+
+.fi-cpe-author {
+  /* font-family: 'Merriweather', 'Georgia', serif; */
+  /* font-size: 0.72rem; */
+  /* color: #6B7280; */
+  font-family: Georgia, serif;
+  font-size: 0.76rem;
+  color: #8A8A8A;
+  display: block;
+  margin-top: 0.25rem;
+}
+
+@media (max-width: 768px) {
+  .fi-cpe-scroll-area {
+    flex: none;
+    height: auto;
+    min-height: auto;
+    overflow-y: visible;
+    direction: ltr;
+    padding-left: 0;
+    padding-right: 0;
+  }
+}
+
+@media (max-width: 540px) {
+  .fi-cpe-row {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .fi-cpe-thumb,
+  .fi-cpe-thumb.book-cover {
+    width: 100%;
+    height: 11.5rem;
+  }
+}

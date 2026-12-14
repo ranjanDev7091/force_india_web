@@ -1,0 +1,261 @@
+/* =========================================================
+   FORCE INDIA - SUBSCRIBE & PAYMENT PAGE (PREMIUM EDITORIAL)
+   ========================================================= */
+.fi-sub-page-card {
+  background: #FFFFFF;
+  border: 0.0625rem solid #EAE6DF;
+  border-radius: 0.45rem;
+  padding: 2.75rem 2.25rem 2.5rem 2.25rem;
+  box-shadow: 0 0.35rem 1.4rem rgba(17, 24, 39, 0.04);
+}
+
+.fi-sub-page-header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+.fi-sub-page-title {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 1.75rem;
+  font-weight: 800;
+  color: #111827;
+  margin: 0 0 0.55rem 0;
+  letter-spacing: -0.01em;
+}
+
+.fi-sub-page-subtitle {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 0.92rem;
+  color: #4B5563;
+  margin: 0;
+  line-height: 1.5;
+}
+
+/* Alerts */
+.fi-sub-alert {
+  max-width: 38rem;
+  margin: 0 auto 1.35rem auto;
+  padding: 0.8rem 1rem;
+  border-radius: 0.3rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  text-align: center;
+}
+
+.fi-sub-alert-warn {
+  background: #FEF3C7;
+  border: 0.0625rem solid #FDE68A;
+  color: #92400E;
+}
+
+.fi-sub-alert-error {
+  background: #FEF2F2;
+  border: 0.0625rem solid #FECACA;
+  color: #991B1B;
+}
+
+.fi-sub-alert-success {
+  background: #ECFDF5;
+  border: 0.0625rem solid #A7F3D0;
+  color: #065F46;
+}
+
+.fi-sub-alert-link {
+  color: #9E1C1C;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+/* Form Layout */
+.fi-sub-form {
+  max-width: 38rem;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.fi-sub-field {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.fi-sub-label {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: #1F2937;
+  text-align: center;
+}
+
+.fi-sub-select-wrap {
+  width: 100%;
+  position: relative;
+}
+
+.fi-sub-select {
+  width: 100%;
+  height: 2.85rem;
+  padding: 0 2.5rem 0 1rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.86rem;
+  font-weight: 500;
+  color: #1F2937;
+  background-color: #FFFFFF;
+  border: 0.0625rem solid #D1D5DB;
+  border-radius: 0.3rem;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+
+.fi-sub-select:hover {
+  border-color: #9CA3AF;
+}
+
+.fi-sub-select:focus {
+  border-color: #9E1C1C;
+  box-shadow: 0 0 0 0.18rem rgba(158, 28, 28, 0.12);
+}
+
+.fi-sub-select:disabled {
+  background-color: #F3F4F6;
+  cursor: not-allowed;
+  opacity: 0.75;
+}
+
+/* Price Summary Pill */
+.fi-sub-summary-pill {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #FAF8F5;
+  border: 0.0625rem solid #E6E0D5;
+  border-left: 0.25rem solid #9E1C1C;
+  border-radius: 0.3rem;
+  padding: 0.75rem 1.05rem;
+}
+
+.fi-sub-summary-label {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.fi-sub-summary-price {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 0.98rem;
+  font-weight: 800;
+  color: #9E1C1C;
+}
+
+/* Continue Button */
+.fi-sub-actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.35rem;
+}
+
+.fi-sub-continue-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-width: 9.5rem;
+  background: #8E1919;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 0.3rem;
+  padding: 0.75rem 2rem;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  box-shadow: 0 0.25rem 0.75rem rgba(142, 25, 25, 0.22);
+  transition: background 0.18s ease, transform 0.15s ease, box-shadow 0.18s ease;
+}
+
+.fi-sub-continue-btn:hover:not(:disabled) {
+  background: #721212;
+  transform: translateY(-0.08rem);
+  box-shadow: 0 0.4rem 1rem rgba(142, 25, 25, 0.3);
+}
+
+.fi-sub-continue-btn:disabled,
+.fi-sub-continue-btn.is-loading {
+  background: #A34A4A;
+  cursor: wait;
+  transform: none;
+}
+
+.fi-sub-spinner {
+  width: 0.9rem;
+  height: 0.9rem;
+  border: 0.14rem solid rgba(255, 255, 255, 0.35);
+  border-top-color: #FFFFFF;
+  border-radius: 50%;
+  animation: fiSubSpin 0.75s linear infinite;
+}
+
+@keyframes fiSubSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.fi-sub-fade-in {
+  animation: fiSubFadeIn 0.22s ease-out;
+}
+
+@keyframes fiSubFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-0.35rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Pledge Note & Trust Row */
+.fi-sub-pledge-note {
+  font-family: 'Merriweather', 'Georgia', serif;
+  font-size: 0.82rem;
+  color: #4B5563;
+  text-align: center;
+  margin: 0.4rem 0 0 0;
+}
+
+.fi-sub-trust-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  padding-top: 1.15rem;
+  margin-top: 0.5rem;
+  border-top: 0.0625rem solid #F1EFEA;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.72rem;
+  font-weight: 600;
+  color: #6B7280;
+}
+
+.fi-sub-trust-dot {
+  color: #D1D5DB;
+}
+
+@media (max-width: 640px) {
+  .fi-sub-page-card {
+    padding: 1.85rem 1.15rem 1.75rem 1.15rem;
+  }
+  .fi-sub-page-title {
+    font-size: 1.45rem;
+  }
+}
